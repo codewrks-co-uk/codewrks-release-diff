@@ -1,0 +1,26 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS & editor
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+dist/
+coverage/
+.npm-cache/
+*.tgz
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+.pytest_cache/
+
+# Go compiled output
+build/

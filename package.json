@@ -1,0 +1,51 @@
+{
+  "name": "@codewrks/release-diff",
+  "version": "0.1.0",
+  "description": "Zero-dependency, offline-first Node.js CLI and ESM library for reproducible TAR/TAR.GZ release verification, SHA-256 & permission comparison, archive traversal defense, and secret/forbidden-file detection.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Luke Mawdsley trading as CODEWRKS Technologies <info@codewrks.co.uk> (https://codewrks.co.uk)",
+  "homepage": "https://github.com/codewrks-co-uk/codewrks-release-diff#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codewrks-co-uk/codewrks-release-diff.git"
+  },
+  "bugs": {
+    "url": "https://github.com/codewrks-co-uk/codewrks-release-diff/issues"
+  },
+  "keywords": [
+    "reproducible-builds",
+    "tar",
+    "tar-gz",
+    "release-verification",
+    "sha256",
+    "security",
+    "supply-chain",
+    "cli",
+    "zero-dependencies"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "release-diff": "./bin/release-diff.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "THIRD_PARTY_NOTICES.md",
+    "CHANGELOG.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check:self": "node ./bin/release-diff.mjs --version",
+    "check:pack": "npm pack --dry-run --cache ./.npm-cache"
+  }
+}
